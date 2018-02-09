@@ -14,6 +14,8 @@
 ### Assumptions
 
 - Query should be case insensitive
+- Query should match part of the value
+   Ex: /search?q=say   should give results having Sayli, Sayali, etc.,
 - Handle errors softly
 - Output Format
 	
