@@ -2,4 +2,4 @@
 
 
 ## Links
-[Search](/Search-end-point)
+[Search](Search-end-point)
