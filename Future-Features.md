@@ -1,0 +1,2 @@
+* Batch as rich object
+
