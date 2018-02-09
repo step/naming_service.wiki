@@ -40,6 +40,6 @@
 - Error codes & Error Messages
   - No Parameters in the url
   - Given filters does not exists in the system
-       Ex: /serach?gen=M     instead of     /search?gender=M
+       Ex: /search?gen=M     instead of     /search?gender=M
 
 
