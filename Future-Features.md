@@ -1,5 +1,5 @@
-Future features
-============================
+## Future features
+
 ```
 {
    name: "Name of the batch",
@@ -12,7 +12,7 @@ Future features
 * Intern's image URL
 
 
-Created Card in Trello
-======================
+## Created Card in Trello
+
 * Batch as rich object
 * Mark intern as not in TW
