@@ -1,4 +1,5 @@
-* Batch as rich object  - Created card in Trello
+Future features
+============================
 ```
 {
    name: "Name of the batch",
@@ -7,7 +8,11 @@
 }
 ```
 * Support of GraphQL
-* Mark intern as not in TW - Created card in Trello
+
 * Intern's image URL
 
 
+Created Card in Trello
+======================
+* Batch as rich object
+* Mark intern as not in TW
