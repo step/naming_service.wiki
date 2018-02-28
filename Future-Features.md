@@ -4,6 +4,8 @@
 
 * Intern's image URL
 
+* Authentication for the API (Search endpoint)
+
 
 ## Created Card in Trello
 
