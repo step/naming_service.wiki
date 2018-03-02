@@ -4,5 +4,5 @@
 
 ![](images/bulk_import.png)
 
-![](images/bulk_import_results_page.png)
+![](images/bulk_import_reuslts_page.png)
 
