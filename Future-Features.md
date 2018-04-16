@@ -6,6 +6,7 @@
 
 * Authentication for the API (Search endpoint)
 
+* Automate running migrations in heroku 
 
 ## Created Card in Trello
 
